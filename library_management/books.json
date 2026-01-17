@@ -1,0 +1,302 @@
+[
+    {
+        "book_id": 1,
+        "book_name": "atomic habits",
+        "book_author": "james clear",
+        "book_qty": 4
+    },
+    {
+        "book_id": 2,
+        "book_name": "satya na prayogo",
+        "book_author": "mahatma gandhi",
+        "book_qty": 2
+    },
+    {
+        "book_id": 3,
+        "book_name": "python",
+        "book_author": "hector garcia",
+        "book_qty": 4
+    },
+    {
+        "book_id": 4,
+        "book_name": "rich dad poor dad",
+        "book_author": "robert kiyosaki",
+        "book_qty": 7
+    },
+    {
+        "book_id": 5,
+        "book_name": "the alchemist",
+        "book_author": "paulo coelho",
+        "book_qty": 2
+    },
+    {
+        "book_id": 6,
+        "book_name": "you can win",
+        "book_author": "shiv khera",
+        "book_qty": 5
+    },
+    {
+        "book_id": 7,
+        "book_name": "think like a monk",
+        "book_author": "jay shetty",
+        "book_qty": 5
+    },
+    {
+        "book_id": 8,
+        "book_name": "wings of fire",
+        "book_author": "a. p. j. abdul kalam",
+        "book_qty": 8
+    },
+    {
+        "book_id": 9,
+        "book_name": "python",
+        "book_author": "robin sharma",
+        "book_qty": 9
+    },
+    {
+        "book_id": 10,
+        "book_name": "sapiens",
+        "book_author": "yuval noah harari",
+        "book_qty": 4
+    },
+    {
+        "book_id": 11,
+        "book_name": "python crash course",
+        "book_author": "eric matthes",
+        "book_qty": 7
+    },
+    {
+        "book_id": 12,
+        "book_name": "clean code",
+        "book_author": "robert c. martin",
+        "book_qty": 6
+    },
+    {
+        "book_id": 13,
+        "book_name": "java programming",
+        "book_author": "yashavant kanetkar",
+        "book_qty": 5
+    },
+    {
+        "book_id": 14,
+        "book_name": "data structures",
+        "book_author": "narasimha karumanchi",
+        "book_qty": 6
+    },
+    {
+        "book_id": 15,
+        "book_name": "web development",
+        "book_author": "jon duckett",
+        "book_qty": 8
+    },
+    {
+        "book_id": 16,
+        "book_name": "atomic habits",
+        "book_author": "robin sharma",
+        "book_qty": 3
+    },
+    {
+        "book_id": 17,
+        "book_name": "ikigai",
+        "book_author": "devdutt pattanaik",
+        "book_qty": 5
+    },
+    {
+        "book_id": 18,
+        "book_name": "rich dad poor dad",
+        "book_author": "ravi subramanian",
+        "book_qty": 4
+    },
+    {
+        "book_id": 19,
+        "book_name": "who will cry when you die",
+        "book_author": "robin sharma",
+        "book_qty": 6
+    },
+    {
+        "book_id": 20,
+        "book_name": "monk who sold his ferrari",
+        "book_author": "robin sharma",
+        "book_qty": 7
+    },
+    {
+        "book_id": 21,
+        "book_name": "ignited minds",
+        "book_author": "a. p. j. abdul kalam",
+        "book_qty": 5
+    },
+    {
+        "book_id": 22,
+        "book_name": "india 2020",
+        "book_author": "a. p. j. abdul kalam",
+        "book_qty": 4
+    },
+    {
+        "book_id": 23,
+        "book_name": "do epic shit",
+        "book_author": "ankur warikoo",
+        "book_qty": 5
+    },
+    {
+        "book_id": 24,
+        "book_name": "make epic money",
+        "book_author": "ankur warikoo",
+        "book_qty": 5
+    },
+    {
+        "book_id": 25,
+        "book_name": "automate the boring stuff",
+        "book_author": "al sweigart",
+        "book_qty": 7
+    },
+    {
+        "book_id": 26,
+        "book_name": "learning python",
+        "book_author": "mark lutz",
+        "book_qty": 4
+    },
+    {
+        "book_id": 27,
+        "book_name": "head first java",
+        "book_author": "kathy sierra",
+        "book_qty": 5
+    },
+    {
+        "book_id": 28,
+        "book_name": "html and css",
+        "book_author": "jon duckett",
+        "book_qty": 6
+    },
+    {
+        "book_id": 29,
+        "book_name": "operating system",
+        "book_author": "abraham silberschatz",
+        "book_qty": 3
+    },
+    {
+        "book_id": 30,
+        "book_name": "computer networks",
+        "book_author": "andrew tanenbaum",
+        "book_qty": 4
+    },
+    {
+        "book_id": 31,
+        "book_name": "deep work",
+        "book_author": "simon sinek",
+        "book_qty": 5
+    },
+    {
+        "book_id": 32,
+        "book_name": "start with why",
+        "book_author": "simon sinek",
+        "book_qty": 6
+    },
+    {
+        "book_id": 33,
+        "book_name": "the alchemist",
+        "book_author": "amish tripathi",
+        "book_qty": 4
+    },
+    {
+        "book_id": 34,
+        "book_name": "the secret",
+        "book_author": "rhonda byrne",
+        "book_qty": 5
+    },
+    {
+        "book_id": 35,
+        "book_name": "rework",
+        "book_author": "jason fried",
+        "book_qty": 4
+    },
+    {
+        "book_id": 36,
+        "book_name": "zero to one",
+        "book_author": "peter thiel",
+        "book_qty": 3
+    },
+    {
+        "book_id": 37,
+        "book_name": "power of subconscious mind",
+        "book_author": "joseph murphy",
+        "book_qty": 6
+    },
+    {
+        "book_id": 38,
+        "book_name": "power of subconscious mind",
+        "book_author": "dale carnegie",
+        "book_qty": 4
+    },
+    {
+        "book_id": 39,
+        "book_name": "you can win",
+        "book_author": "napoleon hill",
+        "book_qty": 5
+    },
+    {
+        "book_id": 40,
+        "book_name": "think and grow rich",
+        "book_author": "napoleon hill",
+        "book_qty": 6
+    },
+    {
+        "book_id": 41,
+        "book_name": "digital minimalism",
+        "book_author": "cal newport",
+        "book_qty": 4
+    },
+    {
+        "book_id": 42,
+        "book_name": "tools of titans",
+        "book_author": "tim ferriss",
+        "book_qty": 3
+    },
+    {
+        "book_id": 43,
+        "book_name": "the compound effect",
+        "book_author": "darren hardy",
+        "book_qty": 5
+    },
+    {
+        "book_id": 44,
+        "book_name": "mindset",
+        "book_author": "carol dweck",
+        "book_qty": 4
+    },
+    {
+        "book_id": 45,
+        "book_name": "design patterns",
+        "book_author": "erich gamma",
+        "book_qty": 6
+    },
+    {
+        "book_id": 46,
+        "book_name": "refactoring",
+        "book_author": "martin fowler",
+        "book_qty": 3
+    },
+    {
+        "book_id": 47,
+        "book_name": "cloud computing",
+        "book_author": "rajkumar buyya",
+        "book_qty": 4
+    },
+    {
+        "book_id": 48,
+        "book_name": "artificial intelligence",
+        "book_author": "stuart russell",
+        "book_qty": 5
+    },
+    {
+        "book_id": 49,
+        "book_name": "machine learning",
+        "book_author": "tom mitchell",
+        "book_qty": 4
+    },
+    {
+        "book_id": 50,
+        "book_name": "data science",
+        "book_author": "joel grus",
+        "book_qty": 6
+    }
+]

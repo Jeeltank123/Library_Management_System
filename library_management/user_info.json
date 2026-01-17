@@ -1,0 +1,73 @@
+[
+    {
+        "Name": "jeel tank",
+        "address": "khadiya",
+        "phone": 6353647067,
+        "username": "jeel915",
+        "password": "jeel123",
+        "history": [
+            {
+                "token": 5,
+                "book": "do epic shit",
+                "author": "ankur warikoo",
+                "date": "2026-01-11"
+            },
+            {
+                "token": 6,
+                "book": "atomic habits",
+                "author": "james clear",
+                "date": "2026-01-12"
+            },
+            {
+                "token": 7,
+                "book": "india 2020",
+                "author": "a. p. j. abdul kalam",
+                "date": "2026-01-13"
+            }
+        ]
+    },
+    {
+        "Name": "rahul",
+        "address": "maninagar",
+        "phone": 9876543210,
+        "username": "rahul123",
+        "password": "rahul@123",
+        "history": [
+            {
+                "token": 8,
+                "book": "deep work",
+                "author": "cal newport",
+                "date": "2026-01-14"
+            },
+            {
+                "token": 9,
+                "book": "rich dad poor dad",
+                "author": "robert kiyosaki",
+                "date": "2026-01-15"
+            }
+        ]
+    },
+    {
+        "Name": "priya",
+        "address": "bapunagar",
+        "phone": 9123456780,
+        "username": "priya007",
+        "password": "priya@007",
+        "history": []
+    },
+    {
+        "Name": "amit",
+        "address": "nikol",
+        "phone": 9012345678,
+        "username": "amit99",
+        "password": "amit@99",
+        "history": [
+            {
+                "token": 10,
+                "book": "the 5 am club",
+                "author": "robin sharma",
+                "date": "2026-01-16"
+            }
+        ]
+    }
+]
